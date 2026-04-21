@@ -1,1 +1,4 @@
 # NeuroStartUp
+
+i learning c++
+
